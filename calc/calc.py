@@ -1,7 +1,7 @@
 from .logger_setup import setup_logging
 from  pathlib import Path
 import json
-BASE_JSON_DIR = Path(__file__).parent
+BASE_JSON_DIR = Path(__file__).parent.parent
 JSON_DIR = BASE_JSON_DIR / "config.json"
 class ApppError(Exception):
     """Неверная операция"""

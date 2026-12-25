@@ -1,7 +1,7 @@
-from .logger_setup import setup_logging
+from calc.logger_setup import setup_logging
 from  pathlib import Path
 import logging
-from . import calc as cl
+import calc.calc as cl
 BASE_DIR=Path(__file__).parent.parent
 CONFIG_PATH = BASE_DIR / "log.txt"
 
